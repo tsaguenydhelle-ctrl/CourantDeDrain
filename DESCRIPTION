@@ -1,0 +1,14 @@
+Package: CourantDeDrain
+Type: Package
+Title: Simulation and Visualization of MOSFET Drain Current
+Version: 0.1.0
+Authors@R: c(person("TSAGUE", "NYDHELLE",email="tsaguenydhelle@gmail.com",role=c("aut" , "cre")))
+Maintainer: Nydhelle Tsague <nydhelle.tsague@example.com>
+Description: Package for simulating battery charge and MOSFET drain current.
+             Provides functions for computing drain current, battery voltage,
+             and visualizing voltage vs current relationships in MOSFET circuits.
+License: MIT + file LICENSE
+Encoding: UTF-8
+RoxygenNote: 7.3.3
+URL: https://github.com/toncompte/CourantDeDrain
+BugReports: https://github.com/toncompte/CourantDeDrain/issues
